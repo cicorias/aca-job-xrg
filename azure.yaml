@@ -1,0 +1,14 @@
+name: aca-job-xrg
+metadata:
+  template: aca-job-xrg@0.0.1
+
+# This project deploys:
+#   - A Container Apps Environment in one resource group (rg-environment)
+#   - A Container App Job in a SEPARATE resource group (rg-job)
+# This validates that a job does not need to be co-located with its environment.
+
+services:
+  job:
+    language: docker
+    host: containerapp
+    project: ./src/job
